@@ -1,63 +1,39 @@
 
 package jugador;
 
+import java.time.LocalDate;
+import personas.Persona;
 
-public class Jugador {
-    private String nombre;
-    private String nacionalidad;
-    private String fechaNacimiento;
-    private int numero;
-    private String posicion;
+/**
+ *
+ * @author Cristopher Arias
+ */
+public class Jugador extends Persona {
     
-    public Jugador(String nombre, String nacionalidad, String fechaNacimiento, int numero, String posicion){
-        this.nombre = nombre;
-        this.nacionalidad = nacionalidad;
-        this.fechaNacimiento = fechaNacimiento;
-        this.posicion = posicion;
-        this.numero = numero;
-                
-    }
-
-    public String getNombre() {
-        return nombre;
-    }
-
-    public void setNombre(String nombre) {
-        this.nombre = nombre;
-    }
-
-    public String getNacionalidad() {
-        return nacionalidad;
-    }
-
-    public void setNacionalidad(String nacionalidad) {
-        this.nacionalidad = nacionalidad;
-    }
-
-    public String getFechaNacimiento() {
-        return fechaNacimiento;
-    }
-
-    public void setFechaNacimiento(String fechaNacimiento) {
-        this.fechaNacimiento = fechaNacimiento;
-    }
+    protected int numero;
+    protected String posision;
 
     public int getNumero() {
         return numero;
+    }
+
+    public String getPosision() {
+        return posision;
     }
 
     public void setNumero(int numero) {
         this.numero = numero;
     }
 
-    public String getPosicion() {
-        return posicion;
+    public void setPosision(String posision) {
+        this.posision = posision;
     }
 
-    public void setPosicion(String posicion) {
-        this.posicion = posicion;
+    public Jugador(int numero, String posision, String nombre, LocalDate fechanacimiento, String nacionalidad) {
+        super(nombre, fechanacimiento, nacionalidad);
+        this.numero = numero;
+        this.posision = posision;
     }
     
     
-
 }
